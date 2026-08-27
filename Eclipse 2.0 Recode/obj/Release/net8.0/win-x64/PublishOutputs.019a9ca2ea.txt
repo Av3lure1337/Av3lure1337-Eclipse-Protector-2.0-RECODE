@@ -1,0 +1,5 @@
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Release\net8.0\win-x64\publish\Eclipse 2.0 Recode.exe
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Release\net8.0\win-x64\publish\Eclipse 2.0 Recode.dll
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Release\net8.0\win-x64\publish\Eclipse 2.0 Recode.deps.json
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Release\net8.0\win-x64\publish\Eclipse 2.0 Recode.runtimeconfig.json
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Release\net8.0\win-x64\publish\Eclipse 2.0 Recode.pdb

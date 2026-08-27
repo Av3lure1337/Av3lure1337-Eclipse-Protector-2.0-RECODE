@@ -1,0 +1,14 @@
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\Eclipse 2.0 Recode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\Eclipse 2.0 Recode.AssemblyInfoInputs.cache
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\Eclipse 2.0 Recode.AssemblyInfo.cs
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\Eclipse 2.0 Recode.csproj.CoreCompileInputs.cache
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Debug\net8.0\Eclipse 2.0 Recode.exe
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Debug\net8.0\Eclipse 2.0 Recode.deps.json
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Debug\net8.0\Eclipse 2.0 Recode.runtimeconfig.json
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Debug\net8.0\Eclipse 2.0 Recode.dll
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\bin\Debug\net8.0\Eclipse 2.0 Recode.pdb
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\Eclipse 2.0 Recode.dll
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\refint\Eclipse 2.0 Recode.dll
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\Eclipse 2.0 Recode.pdb
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\Eclipse 2.0 Recode.genruntimeconfig.cache
+C:\Users\av3lure1337\Desktop\coding\My Protection\Eclipse 2.0 Recode\Eclipse 2.0 Recode\obj\Debug\net8.0\ref\Eclipse 2.0 Recode.dll
